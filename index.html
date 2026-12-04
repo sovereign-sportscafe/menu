@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1a42">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sovereign Menu">
+<title>Sovereign Sports Café – Drinks Menu</title>
+<meta name="description" content="Drinks menu for Sovereign Sports Café, Jeffreys Bay.">
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="preload" href="assets/logo.webp" as="image">
+<link rel="preload" href="assets/shoulders-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/barlow-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:BSD;src:url(assets/shoulders-900.woff2) format("woff2");font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:BC;src:url(assets/barlow-500.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:BC;src:url(assets/barlow-600.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:BC;src:url(assets/barlow-700.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:BC;src:url(assets/barlow-800.woff2) format("woff2");font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:BC;src:url(assets/barlow-900.woff2) format("woff2");font-weight:900;font-style:normal;font-display:swap}
+:root{
+  --pg:#12295c; --navy:#0a1a42; --card:#1a3675; --ac:#f4b92c; --ink:#fff; --muted:#c3cfea; --line:#5a72ad;
+  --safe-top:env(safe-area-inset-top,0px); --safe-bot:env(safe-area-inset-bottom,0px); --nav-h:0px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--navy);color:var(--ink);
+  font-family:BC,system-ui,sans-serif;font-weight:600;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100%;background:var(--pg)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+/* Hero */
+.hero{position:relative;text-align:center;padding:calc(16px + var(--safe-top)) 16px 18px;background:var(--navy)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--ac)}
+.logo-panel{background:#fff;border-radius:14px;padding:14px 18px 12px;width:min(78vw,280px);margin:0 auto 12px}
+.logo{width:100%;height:auto}
+.place{margin:0;font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:.82rem;color:var(--ac)}
+.hero h1{font-family:BSD,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;
+  font-size:clamp(2.1rem,10vw,2.7rem);line-height:.9;letter-spacing:.02em;margin:6px 0 10px}
+.menu-label{display:inline-block;background:var(--ac);color:var(--navy);font-weight:900;letter-spacing:.16em;
+  text-transform:uppercase;font-size:.85rem;padding:5px 12px 5px 14px;transform:skewX(-10deg);margin:0}
+
+/* Sticky nav */
+.sticky{position:sticky;top:0;z-index:50;background:rgba(10,26,66,.94);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:2px solid var(--ac);padding:8px 0 6px}
+.search-wrap{padding:0 12px 8px}
+.search{width:100%;appearance:none;border:1.5px solid rgba(255,255,255,.22);background:#132448;color:#fff;
+  border-radius:999px;padding:10px 16px;font:600 1rem BC,system-ui,sans-serif}
+.search::placeholder{color:#9aacd4}
+.search:focus{outline:2px solid var(--ac);border-color:var(--ac)}
+.chips{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 12px 8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;text-decoration:none;color:#fff;font-weight:800;font-size:.86rem;letter-spacing:.04em;
+  text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1.5px solid rgba(255,255,255,.2);background:#132448;white-space:nowrap}
+.chip.is-on,.chip:focus{background:var(--ac);color:var(--navy);border-color:transparent}
+
+/* Sections */
+main{padding:8px 14px 40px;max-width:720px;margin:0 auto}
+.sec{scroll-margin-top:calc(var(--nav-h,7rem) + 10px);margin:22px 0 28px;background:var(--card);
+  border-top:4px solid var(--ac);padding:16px 14px 12px;border-radius:0 0 10px 10px}
+.kick{font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);font-size:.78rem;margin:0 0 6px}
+.hh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sec-head h2{font-family:BSD,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;
+  font-size:clamp(1.7rem,7.5vw,2.2rem);line-height:1;margin:0;background:var(--ac);color:var(--navy);
+  padding:3px 14px 5px 10px;transform:skewX(-8deg);display:inline-block}
+.tagline{font-style:italic;font-weight:700;color:var(--muted);margin:8px 0 4px;font-size:1.02rem}
+.rule{margin:10px 0 6px;padding:8px 10px;border-left:4px solid var(--ac);background:rgba(10,26,66,.55);font-weight:700;line-height:1.25}
+.mini{font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ac);font-size:.82rem;
+  margin:16px 0 4px;border-bottom:1px solid var(--line);padding-bottom:3px}
+.bdg{display:inline-block;background:#fff;color:var(--navy);font-weight:900;font-size:.72rem;letter-spacing:.08em;
+  text-transform:uppercase;padding:4px 9px;border-radius:999px;transform:rotate(-3deg);box-shadow:0 2px 0 var(--ac)}
+
+.item{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:8px 0;
+  border-bottom:1px dotted var(--line)}
+.iname{min-width:0;flex:1}
+.iname .n{font-weight:700;font-size:1.12rem;line-height:1.2}
+.note{font-size:.88rem;color:var(--muted);font-weight:600;margin-top:1px}
+.pr{color:var(--ac);font-weight:900;font-size:1.2rem;white-space:nowrap;letter-spacing:.02em}
+
+.deal{position:relative;margin:12px 0;padding:14px 12px 12px;background:var(--navy);border-left:5px solid var(--ac)}
+.deal .bdg{position:absolute;right:10px;top:-8px}
+.drow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dl{min-width:0}
+.deal h3{font-family:BSD,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;
+  font-size:1.45rem;line-height:1;margin:0 0 4px}
+.deal .line{font-weight:600;font-size:1rem}
+.dtag{font-style:italic;font-weight:700;color:var(--ac);margin-top:6px;font-size:.95rem}
+.deal em{font-style:normal;font-weight:900;font-size:1.45rem;background:var(--ac);color:var(--navy);
+  padding:6px 10px;transform:skewX(-8deg);white-space:nowrap}
+
+.rules{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:10px}
+.rules li{display:flex;gap:10px;align-items:flex-start;font-weight:700;font-size:1.05rem;line-height:1.25}
+.rules li b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--ac);color:var(--navy);
+  display:flex;align-items:center;justify-content:center;font-family:BSD,sans-serif;font-size:1.05rem}
+
+.foot{text-align:center;padding:16px 16px calc(28px + var(--safe-bot));background:var(--ac);color:var(--navy);
+  font-weight:700;font-size:.92rem;line-height:1.4}
+.foot p{margin:0 0 8px}
+.foot .venue{font-weight:900;letter-spacing:.12em;text-transform:uppercase;margin-top:10px}
+
+.none{display:none;text-align:center;padding:28px 12px;color:var(--muted);font-weight:700}
+body.is-filter .none.is-show{display:block}
+body.is-filter .sec.is-empty,body.is-filter .item.is-hide,body.is-filter .deal.is-hide{display:none}
+
+@media (min-width:720px){
+  .hero{padding-top:calc(28px + var(--safe-top))}
+  .logo-panel{width:300px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="logo-panel"><img class="logo" src="assets/logo.webp" width="900" height="341" alt="Sovereign, Jeffreys Bay"></div>
+  <p class="place">Jeffreys Bay</p>
+  <h1>Sovereign<br>Sports Café</h1>
+  <p class="menu-label">Match-day drinks menu</p>
+</header>
+<div class="sticky">
+  <div class="search-wrap">
+    <label class="visually-hidden" for="q">Search drinks</label>
+    <input id="q" class="search" type="search" placeholder="Search drinks…" autocomplete="off" enterkeyhint="search">
+  </div>
+  <nav class="chips" aria-label="Menu sections"><a class="chip is-on" href="#draught">Draught</a><a class="chip" href="#double-tap">Double Tap</a><a class="chip" href="#box-specials">Box Specials</a><a class="chip" href="#beers">Beer &amp; Ciders</a><a class="chip" href="#softies">Softies</a><a class="chip" href="#wine">Wine</a><a class="chip" href="#tots">Tots</a><a class="chip" href="#shooters">Shooters</a><a class="chip" href="#house-rules">House Rules</a></nav>
+</div>
+<main>
+<section id="draught" class="sec" data-title="Draught"><header class="sec-head"><div class="kick">Kick-Off</div><div class="hh"><h2>Draught</h2></div><p class="tagline">Ice cold, straight from the tap to the stand.</p></header><div class="item" data-q="windhoek draught"><div class="iname"><span class="n">Windhoek Draught</span></div><b class='pr'>R45</b></div><div class="item" data-q="black label draught"><div class="iname"><span class="n">Black Label Draught</span></div><b class='pr'>R45</b></div><div class="item" data-q="castle lite draught"><div class="iname"><span class="n">Castle Lite Draught</span></div><b class='pr'>R45</b></div></section><section id="double-tap" class="sec" data-title="Double Tap"><header class="sec-head"><div class="kick">Line-Up</div><div class="hh"><h2>Double Tap</h2><span class="bdg">Ref&#x27;s Pick</span></div><p class="rule">Both pints poured together. No raincheck on your second round, it&#x27;s a team play.</p></header><div class="item" data-q="2 × windhoek draught"><div class="iname"><span class="n">2 × Windhoek Draught</span></div><b class='pr'>R80</b></div><div class="item" data-q="2 × black label draught"><div class="iname"><span class="n">2 × Black Label Draught</span></div><b class='pr'>R80</b></div><div class="item" data-q="2 × castle lite draught"><div class="iname"><span class="n">2 × Castle Lite Draught</span></div><b class='pr'>R80</b></div></section><section id="box-specials" class="sec" data-title="Box Specials"><header class="sec-head"><div class="kick">Man of the Match</div><div class="hh"><h2>Box Specials</h2></div><p class="tagline">Feeling lucky? Start with a sure thing.</p></header><article class="deal" data-q="penalty shootout 3 × double richelieu &amp; mix three in a row, the only jackpot guaranteed tonight."><span class="bdg">Crowd Favourite</span><div class="drow"><div class="dl"><h3>PENALTY SHOOTOUT</h3><div class="line">3 × Double Richelieu &amp; mix</div><div class="dtag">Three in a row, the only jackpot guaranteed tonight.</div></div><em>R105</em></div></article><article class="deal" data-q="extra time 2 × double captain morgan &amp; mix"><div class="drow"><div class="dl"><h3>EXTRA TIME</h3><div class="line">2 × Double Captain Morgan &amp; mix</div></div><em>R89</em></div></article><article class="deal" data-q="red card 2 × double red heart &amp; mix"><div class="drow"><div class="dl"><h3>RED CARD</h3><div class="line">2 × Double Red Heart &amp; mix</div></div><em>R89</em></div></article><article class="deal" data-q="golden goal 2 × double spiced gold &amp; mix"><div class="drow"><div class="dl"><h3>GOLDEN GOAL</h3><div class="line">2 × Double Spiced Gold &amp; mix</div></div><em>R89</em></div></article><article class="deal" data-q="hat-trick 3 × double klipdrift &amp; mix"><span class="bdg">Local Legend</span><div class="drow"><div class="dl"><h3>HAT-TRICK</h3><div class="line">3 × Double Klipdrift &amp; mix</div></div><em>R105</em></div></article><article class="deal" data-q="full time 4 × double count pushkin &amp; mix"><div class="drow"><div class="dl"><h3>FULL TIME</h3><div class="line">4 × Double Count Pushkin &amp; mix</div></div><em>R99</em></div></article><article class="deal" data-q="wild card double jack daniel&#x27;s &amp; mix"><div class="drow"><div class="dl"><h3>WILD CARD</h3><div class="line">Double Jack Daniel&#x27;s &amp; mix</div></div><em>R49</em></div></article><h3 class="mini">Doubles</h3><div class="item" data-q="double klipdrift &amp; mix"><div class="iname"><span class="n">Double Klipdrift &amp; mix</span></div><b class="pr">R40</b></div><div class="item" data-q="double richelieu &amp; mix"><div class="iname"><span class="n">Double Richelieu &amp; mix</span></div><b class="pr">R40</b></div></section><section id="beers" class="sec" data-title="Beer &amp; Ciders"><header class="sec-head"><div class="kick">Full Squad</div><div class="hh"><h2>Beer &amp; Ciders</h2></div><p class="tagline">Pick your starting eleven.</p></header><div class="item" data-q="black label"><div class="iname"><span class="n">Black Label</span></div><b class='pr'>R30</b></div><div class="item" data-q="castle"><div class="iname"><span class="n">Castle</span></div><b class='pr'>R30</b></div><div class="item" data-q="castle lite"><div class="iname"><span class="n">Castle Lite</span></div><b class='pr'>R30</b></div><div class="item" data-q="castle double malt"><div class="iname"><span class="n">Castle Double Malt</span></div><b class='pr'>R30</b></div><div class="item" data-q="amstel"><div class="iname"><span class="n">Amstel</span></div><b class='pr'>R32</b></div><div class="item" data-q="bernini classic / blush / mimosa"><div class="iname"><span class="n">Bernini</span><div class="note">Classic / Blush / Mimosa</div></div><b class='pr'>R32</b></div><div class="item" data-q="brutal fruit"><div class="iname"><span class="n">Brutal Fruit</span></div><b class='pr'>R32</b></div><div class="item" data-q="flying fish"><div class="iname"><span class="n">Flying Fish</span></div><b class='pr'>R32</b></div><div class="item" data-q="heineken"><div class="iname"><span class="n">Heineken</span></div><b class='pr'>R33</b></div><div class="item" data-q="hunter&#x27;s gold / dry"><div class="iname"><span class="n">Hunter&#x27;s Gold / Dry</span></div><b class='pr'>R33</b></div><div class="item" data-q="sol"><div class="iname"><span class="n">Sol</span></div><b class='pr'>R33</b></div><div class="item" data-q="stella artois"><div class="iname"><span class="n">Stella Artois</span></div><b class='pr'>R33</b></div><div class="item" data-q="jc le roux cans"><div class="iname"><span class="n">JC Le Roux Cans</span></div><b class='pr'>R34</b></div><div class="item" data-q="black crown"><div class="iname"><span class="n">Black Crown</span></div><b class='pr'>R35</b></div><div class="item" data-q="bacardi breezer"><div class="iname"><span class="n">Bacardi Breezer</span></div><b class='pr'>R37</b></div><div class="item" data-q="corona"><div class="iname"><span class="n">Corona</span></div><b class='pr'>R39</b></div><div class="item" data-q="savanna dry / light / angry lemon / alc free"><div class="iname"><span class="n">Savanna</span><div class="note">Dry / Light / Angry Lemon / Alc Free</div></div><b class='pr'>R39</b></div><div class="item" data-q="smirnoff spin / storm / pine"><div class="iname"><span class="n">Smirnoff</span><div class="note">Spin / Storm / Pine</div></div><b class='pr'>R39</b></div><div class="item" data-q="windhoek draught bottle"><div class="iname"><span class="n">Windhoek Draught</span><div class="note">bottle</div></div><b class='pr'>R39</b></div><div class="item" data-q="xtreme"><div class="iname"><span class="n">Xtreme</span></div><b class='pr'>R39</b></div><div class="item" data-q="belgravia"><div class="iname"><span class="n">Belgravia</span></div><b class='pr'>R40</b></div><div class="item" data-q="milk stout"><div class="iname"><span class="n">Milk Stout</span></div><b class='pr'>R31</b></div><div class="item" data-q="hunter&#x27;s iced 500 ml 500 ml can"><div class="iname"><span class="n">Hunter&#x27;s Iced 500 ml</span><div class="note">500 ml can</div></div><b class='pr'>R36</b></div><div class="item" data-q="mxd"><div class="iname"><span class="n">MXD</span></div><b class='pr'>R38</b></div><div class="item" data-q="ice tropez"><div class="iname"><span class="n">Ice Tropez</span></div><b class='pr'>R120</b></div></section><section id="softies" class="sec" data-title="Softies"><header class="sec-head"><div class="kick">Half-Time</div><div class="hh"><h2>Softies</h2></div><p class="tagline">Designated drivers: you are the MVP.</p></header><div class="item" data-q="absolutely water"><div class="iname"><span class="n">Absolutely Water</span></div><b class='pr'>R20</b></div><div class="item" data-q="appletiser / grapetiser"><div class="iname"><span class="n">Appletiser / Grapetiser</span></div><b class='pr'>R33</b></div><div class="item" data-q="appletiser 1.25 litre"><div class="iname"><span class="n">Appletiser 1.25 Litre</span></div><b class='pr'>R79</b></div><div class="item" data-q="cappy juice"><div class="iname"><span class="n">Cappy Juice</span></div><b class='pr'>R27</b></div><div class="item" data-q="coke 1 litre"><div class="iname"><span class="n">Coke 1 Litre</span></div><b class='pr'>R36</b></div><div class="item" data-q="red bull"><div class="iname"><span class="n">Red Bull</span></div><b class='pr'>R36</b></div><div class="item" data-q="rock shandy"><div class="iname"><span class="n">Rock Shandy</span></div><b class='pr'>R39</b></div><div class="item" data-q="sodas 200 ml dry lemon / tonic / soda water"><div class="iname"><span class="n">Sodas 200 ml</span><div class="note">Dry Lemon / Tonic / Soda Water</div></div><b class='pr'>R21</b></div><div class="item" data-q="sodas 300 ml coke / fanta orange"><div class="iname"><span class="n">Sodas 300 ml</span><div class="note">Coke / Fanta Orange</div></div><b class='pr'>R24</b></div><div class="item" data-q="valpré"><div class="iname"><span class="n">Valpré</span></div><b class='pr'>R24</b></div></section><section id="wine" class="sec" data-title="Wine O&#x27;Clock"><header class="sec-head"><div class="kick">Half-Time</div><div class="hh"><h2>Wine O&#x27;Clock</h2></div><p class="tagline">A glass at half-time never hurt anyone&#x27;s game.</p></header><h3 class="mini">By the glass</h3><div class="item" data-q="drostdy hof claret select"><div class="iname"><span class="n">Drostdy Hof Claret Select</span></div><b class='pr'>R26</b></div><div class="item" data-q="drostdy hof premier grand cru"><div class="iname"><span class="n">Drostdy Hof Premier Grand Cru</span></div><b class='pr'>R26</b></div><div class="item" data-q="drostdy hof rosé"><div class="iname"><span class="n">Drostdy Hof Rosé</span></div><b class='pr'>R26</b></div><div class="item" data-q="old brown sherry new"><div class="iname"><span class="n">Old Brown Sherry</span><div class="note">new</div></div><b class='pr'>R25.50</b></div><h3 class="mini">By the bottle</h3><div class="item" data-q="durbanville hills merlot"><div class="iname"><span class="n">Durbanville Hills Merlot</span></div><b class='pr'>R165</b></div><div class="item" data-q="durbanville hills sauvignon blanc"><div class="iname"><span class="n">Durbanville Hills Sauvignon Blanc</span></div><b class='pr'>R165</b></div><div class="item" data-q="nederburg rosé"><div class="iname"><span class="n">Nederburg Rosé</span></div><b class='pr'>R140</b></div><div class="item" data-q="two oceans cabernet merlot"><div class="iname"><span class="n">Two Oceans Cabernet Merlot</span></div><b class='pr'>R130</b></div><div class="item" data-q="two oceans sauvignon blanc"><div class="iname"><span class="n">Two Oceans Sauvignon Blanc</span></div><b class='pr'>R130</b></div><h3 class="mini">Bubbles</h3><div class="item" data-q="jc le roux"><div class="iname"><span class="n">JC Le Roux</span></div><b class='pr'>R179</b></div><div class="item" data-q="pongrácz (mcc)"><div class="iname"><span class="n">Pongrácz (MCC)</span></div><b class='pr'>R350</b></div></section><section id="tots" class="sec" data-title="Tot Prices"><header class="sec-head"><div class="kick">Extra Time</div><div class="hh"><h2>Tot Prices</h2></div><p class="tagline">Every tot&#x27;s a winner.</p></header><div class="item" data-q="absolut tabasco"><div class="iname"><span class="n">Absolut Tabasco</span></div><b class='pr'>R30</b></div><div class="item" data-q="absolut vodka"><div class="iname"><span class="n">Absolut Vodka</span></div><b class='pr'>R25</b></div><div class="item" data-q="amarula"><div class="iname"><span class="n">Amarula</span></div><b class='pr'>R20</b></div><div class="item" data-q="amarula gin"><div class="iname"><span class="n">Amarula Gin</span></div><b class='pr'>R17</b></div><div class="item" data-q="astral blanco / reposado"><div class="iname"><span class="n">Astral Blanco / Reposado</span></div><b class='pr'>R30</b></div><div class="item" data-q="bacardi"><div class="iname"><span class="n">Bacardi</span></div><b class='pr'>R19</b></div><div class="item" data-q="bain&#x27;s cape mountain"><div class="iname"><span class="n">Bain&#x27;s Cape Mountain</span></div><b class='pr'>R29</b></div><div class="item" data-q="ballantine&#x27;s gold"><div class="iname"><span class="n">Ballantine&#x27;s Gold</span></div><b class='pr'>R65</b></div><div class="item" data-q="bell&#x27;s"><div class="iname"><span class="n">Bell&#x27;s</span></div><b class='pr'>R18</b></div><div class="item" data-q="belvedere vodka"><div class="iname"><span class="n">Belvedere Vodka</span></div><b class='pr'>R46</b></div><div class="item" data-q="bisquit"><div class="iname"><span class="n">Bisquit</span></div><b class='pr'>R46</b></div><div class="item" data-q="bisquit vsop"><div class="iname"><span class="n">Bisquit VSOP</span></div><b class='pr'>R66</b></div><div class="item" data-q="black bottle"><div class="iname"><span class="n">Black Bottle</span></div><b class='pr'>R25</b></div><div class="item" data-q="bombay sapphire"><div class="iname"><span class="n">Bombay Sapphire</span></div><b class='pr'>R23</b></div><div class="item" data-q="butler&#x27;s"><div class="iname"><span class="n">Butler&#x27;s</span></div><b class='pr'>R20</b></div><div class="item" data-q="cactus jack"><div class="iname"><span class="n">Cactus Jack</span></div><b class='pr'>R30</b></div><div class="item" data-q="cactus jack bubblegum"><div class="iname"><span class="n">Cactus Jack Bubblegum</span></div><b class='pr'>R20</b></div><div class="item" data-q="captain morgan"><div class="iname"><span class="n">Captain Morgan</span></div><b class='pr'>R19</b></div><div class="item" data-q="chivas regal"><div class="iname"><span class="n">Chivas Regal</span></div><b class='pr'>R39</b></div><div class="item" data-q="cîroc"><div class="iname"><span class="n">Cîroc</span></div><b class='pr'>R46</b></div><div class="item" data-q="coco rico"><div class="iname"><span class="n">Coco Rico</span></div><b class='pr'>R20</b></div><div class="item" data-q="count pushkin"><div class="iname"><span class="n">Count Pushkin</span></div><b class='pr'>R15</b></div><div class="item" data-q="courvoisier vs"><div class="iname"><span class="n">Courvoisier VS</span></div><b class='pr'>R46</b></div><div class="item" data-q="crown royal"><div class="iname"><span class="n">Crown Royal</span></div><b class='pr'>R85</b></div><div class="item" data-q="cruz vodka"><div class="iname"><span class="n">Cruz Vodka</span></div><b class='pr'>R25</b></div><div class="item" data-q="disaronno amaretto"><div class="iname"><span class="n">Disaronno Amaretto</span></div><b class='pr'>R36</b></div><div class="item" data-q="don julio (blanco / reposado)"><div class="iname"><span class="n">Don Julio (Blanco / Reposado)</span></div><b class='pr'>R70</b></div><div class="item" data-q="d&#x27;ussé vsop"><div class="iname"><span class="n">D&#x27;ussé VSOP</span></div><b class='pr'>R66</b></div><div class="item" data-q="el jimador (blanco / reposado)"><div class="iname"><span class="n">El Jimador (Blanco / Reposado)</span></div><b class='pr'>R30</b></div><div class="item" data-q="firewater"><div class="iname"><span class="n">Firewater</span></div><b class='pr'>R30</b></div><div class="item" data-q="glayva"><div class="iname"><span class="n">Glayva</span></div><b class='pr'>R30</b></div><div class="item" data-q="glenmorangie 10 year"><div class="iname"><span class="n">Glenmorangie 10 Year</span></div><b class='pr'>R44</b></div><div class="item" data-q="glenmorangie 12 year"><div class="iname"><span class="n">Glenmorangie 12 Year</span></div><b class='pr'>R49</b></div><div class="item" data-q="gordon&#x27;s"><div class="iname"><span class="n">Gordon&#x27;s</span></div><b class='pr'>R15</b></div><div class="item" data-q="grey goose"><div class="iname"><span class="n">Grey Goose</span></div><b class='pr'>R46</b></div><div class="item" data-q="hendrick&#x27;s gin"><div class="iname"><span class="n">Hendrick&#x27;s Gin</span></div><b class='pr'>R46</b></div><div class="item" data-q="hennessy vs"><div class="iname"><span class="n">Hennessy VS</span></div><b class='pr'>R46</b></div><div class="item" data-q="hennessy vsop"><div class="iname"><span class="n">Hennessy VSOP</span></div><b class='pr'>R66</b></div><div class="item" data-q="inverroche amber"><div class="iname"><span class="n">Inverroche Amber</span></div><b class='pr'>R46</b></div><div class="item" data-q="irish mist"><div class="iname"><span class="n">Irish Mist</span></div><b class='pr'>R42</b></div><div class="item" data-q="j&amp;b"><div class="iname"><span class="n">J&amp;B</span></div><b class='pr'>R18</b></div><div class="item" data-q="jack daniel&#x27;s"><div class="iname"><span class="n">Jack Daniel&#x27;s</span></div><b class='pr'>R30</b></div><div class="item" data-q="jack daniel&#x27;s apple"><div class="iname"><span class="n">Jack Daniel&#x27;s Apple</span></div><b class='pr'>R30</b></div><div class="item" data-q="jack daniel&#x27;s fire"><div class="iname"><span class="n">Jack Daniel&#x27;s Fire</span></div><b class='pr'>R30</b></div><div class="item" data-q="jack daniel&#x27;s gentleman jack"><div class="iname"><span class="n">Jack Daniel&#x27;s Gentleman Jack</span></div><b class='pr'>R35</b></div><div class="item" data-q="jack daniel&#x27;s honey"><div class="iname"><span class="n">Jack Daniel&#x27;s Honey</span></div><b class='pr'>R30</b></div><div class="item" data-q="jägermeister"><div class="iname"><span class="n">Jägermeister</span></div><b class='pr'>R30</b></div><div class="item" data-q="jägermeister orange"><div class="iname"><span class="n">Jägermeister Orange</span></div><b class='pr'>R30</b></div><div class="item" data-q="jameson"><div class="iname"><span class="n">Jameson</span></div><b class='pr'>R29</b></div><div class="item" data-q="jameson select reserve"><div class="iname"><span class="n">Jameson Select Reserve</span></div><b class='pr'>R46</b></div><div class="item" data-q="johnnie walker black"><div class="iname"><span class="n">Johnnie Walker Black</span></div><b class='pr'>R33</b></div><div class="item" data-q="johnnie walker blonde"><div class="iname"><span class="n">Johnnie Walker Blonde</span></div><b class='pr'>R30</b></div><div class="item" data-q="johnnie walker gold label"><div class="iname"><span class="n">Johnnie Walker Gold Label</span></div><b class='pr'>R55</b></div><div class="item" data-q="johnnie walker jet"><div class="iname"><span class="n">Johnnie Walker Jet</span></div><b class='pr'>R33</b></div><div class="item" data-q="johnnie walker red"><div class="iname"><span class="n">Johnnie Walker Red</span></div><b class='pr'>R21</b></div><div class="item" data-q="johnnie walker swing"><div class="iname"><span class="n">Johnnie Walker Swing</span></div><b class='pr'>R85</b></div><div class="item" data-q="jose cuervo"><div class="iname"><span class="n">Jose Cuervo</span></div><b class='pr'>R30</b></div><div class="item" data-q="kahlúa"><div class="iname"><span class="n">Kahlúa</span></div><b class='pr'>R30</b></div><div class="item" data-q="klipdrift"><div class="iname"><span class="n">Klipdrift</span></div><b class='pr'>R15</b></div><div class="item" data-q="klipdrift premium"><div class="iname"><span class="n">Klipdrift Premium</span></div><b class='pr'>R19</b></div><div class="item" data-q="libido"><div class="iname"><span class="n">Libido</span></div><b class='pr'>R20</b></div><div class="item" data-q="lovoka"><div class="iname"><span class="n">Lovoka</span></div><b class='pr'>R30</b></div><div class="item" data-q="malibu"><div class="iname"><span class="n">Malibu</span></div><b class='pr'>R19</b></div><div class="item" data-q="martell vs"><div class="iname"><span class="n">Martell VS</span></div><b class='pr'>R46</b></div><div class="item" data-q="monkey shoulder"><div class="iname"><span class="n">Monkey Shoulder</span></div><b class='pr'>R30</b></div><div class="item" data-q="old buck gin"><div class="iname"><span class="n">Old Buck Gin</span></div><b class='pr'>R15</b></div><div class="item" data-q="olmeca silver"><div class="iname"><span class="n">Olmeca Silver</span></div><b class='pr'>R30</b></div><div class="item" data-q="oude meester demant"><div class="iname"><span class="n">Oude Meester Demant</span></div><b class='pr'>R20</b></div><div class="item" data-q="po10c"><div class="iname"><span class="n">Po10c</span></div><b class='pr'>R20</b></div><div class="item" data-q="ponchos"><div class="iname"><span class="n">Ponchos</span></div><b class='pr'>R30</b></div><div class="item" data-q="red heart"><div class="iname"><span class="n">Red Heart</span></div><b class='pr'>R19</b></div><div class="item" data-q="relic apple sour"><div class="iname"><span class="n">Relic Apple Sour</span></div><b class='pr'>R20</b></div><div class="item" data-q="relic caramel"><div class="iname"><span class="n">Relic Caramel</span></div><b class='pr'>R20</b></div><div class="item" data-q="rémy martin vs"><div class="iname"><span class="n">Rémy Martin VS</span></div><b class='pr'>R46</b></div><div class="item" data-q="rémy martin vsop"><div class="iname"><span class="n">Rémy Martin VSOP</span></div><b class='pr'>R66</b></div><div class="item" data-q="richelieu"><div class="iname"><span class="n">Richelieu</span></div><b class='pr'>R17</b></div><div class="item" data-q="richelieu 10 year"><div class="iname"><span class="n">Richelieu 10 Year</span></div><b class='pr'>R22</b></div><div class="item" data-q="russian bear"><div class="iname"><span class="n">Russian Bear</span></div><b class='pr'>R15</b></div><div class="item" data-q="singleton 12 year"><div class="iname"><span class="n">Singleton 12 Year</span></div><b class='pr'>R40</b></div><div class="item" data-q="skyy vodka"><div class="iname"><span class="n">Skyy Vodka</span></div><b class='pr'>R25</b></div><div class="item" data-q="smirnoff 1818"><div class="iname"><span class="n">Smirnoff 1818</span></div><b class='pr'>R15</b></div><div class="item" data-q="smirnoff 21"><div class="iname"><span class="n">Smirnoff 21</span></div><b class='pr'>R17</b></div><div class="item" data-q="southern comfort"><div class="iname"><span class="n">Southern Comfort</span></div><b class='pr'>R19</b></div><div class="item" data-q="spiced gold"><div class="iname"><span class="n">Spiced Gold</span></div><b class='pr'>R19</b></div><div class="item" data-q="strawberry lips"><div class="iname"><span class="n">Strawberry Lips</span></div><b class='pr'>R20</b></div><div class="item" data-q="stroh"><div class="iname"><span class="n">Stroh</span></div><b class='pr'>R36</b></div><div class="item" data-q="tang"><div class="iname"><span class="n">Tang</span></div><b class='pr'>R20</b></div><div class="item" data-q="tanqueray"><div class="iname"><span class="n">Tanqueray</span></div><b class='pr'>R25</b></div><div class="item" data-q="tanqueray 10"><div class="iname"><span class="n">Tanqueray 10</span></div><b class='pr'>R46</b></div><div class="item" data-q="tullamore d.e.w."><div class="iname"><span class="n">Tullamore D.E.W.</span></div><b class='pr'>R30</b></div><div class="item" data-q="wild turkey"><div class="iname"><span class="n">Wild Turkey</span></div><b class='pr'>R29</b></div><div class="item" data-q="wild turkey rare breed"><div class="iname"><span class="n">Wild Turkey Rare Breed</span></div><b class='pr'>R60</b></div><div class="item" data-q="zappa"><div class="iname"><span class="n">Zappa</span></div><b class='pr'>R25</b></div></section><section id="shooters" class="sec" data-title="Shooters"><header class="sec-head"><div class="kick">Penalty Shots</div><div class="hh"><h2>Shooters</h2></div><p class="tagline">Down in one — boom!</p></header><div class="item" data-q="amarula"><div class="iname"><span class="n">Amarula</span></div><b class='pr'>R20</b></div><div class="item" data-q="cactus jack bubblegum"><div class="iname"><span class="n">Cactus Jack Bubblegum</span></div><b class='pr'>R20</b></div><div class="item" data-q="coco rico"><div class="iname"><span class="n">Coco Rico</span></div><b class='pr'>R20</b></div><div class="item" data-q="libido"><div class="iname"><span class="n">Libido</span></div><b class='pr'>R20</b></div><div class="item" data-q="po10c"><div class="iname"><span class="n">Po10c</span></div><b class='pr'>R20</b></div><div class="item" data-q="relic caramel"><div class="iname"><span class="n">Relic Caramel</span></div><b class='pr'>R20</b></div><div class="item" data-q="springbok"><div class="iname"><span class="n">Springbok</span></div><b class='pr'>R20</b></div><div class="item" data-q="strawberry lips"><div class="iname"><span class="n">Strawberry Lips</span></div><b class='pr'>R20</b></div><div class="item" data-q="tang apple / cherry / blueberry"><div class="iname"><span class="n">Tang</span><div class="note">Apple / Cherry / Blueberry</div></div><b class='pr'>R20</b></div><div class="item" data-q="zappa"><div class="iname"><span class="n">Zappa</span></div><b class='pr'>R25</b></div><div class="item" data-q="absolut tabasco"><div class="iname"><span class="n">Absolut Tabasco</span></div><b class='pr'>R30</b></div><div class="item" data-q="astral tequila blanco / reposado"><div class="iname"><span class="n">Astral Tequila Blanco / Reposado</span></div><b class='pr'>R30</b></div><div class="item" data-q="disaronno amaretto"><div class="iname"><span class="n">Disaronno Amaretto</span></div><b class='pr'>R36</b></div><div class="item" data-q="el jimador reposado / blanco"><div class="iname"><span class="n">El Jimador Reposado / Blanco</span></div><b class='pr'>R30</b></div><div class="item" data-q="jack daniel&#x27;s apple / fire"><div class="iname"><span class="n">Jack Daniel&#x27;s Apple / Fire</span></div><b class='pr'>R30</b></div><div class="item" data-q="jack daniel&#x27;s honey"><div class="iname"><span class="n">Jack Daniel&#x27;s Honey</span></div><b class='pr'>R30</b></div><div class="item" data-q="jägermeister"><div class="iname"><span class="n">Jägermeister</span></div><b class='pr'>R30</b></div><div class="item" data-q="jose cuervo"><div class="iname"><span class="n">Jose Cuervo</span></div><b class='pr'>R30</b></div><div class="item" data-q="kahlúa"><div class="iname"><span class="n">Kahlúa</span></div><b class='pr'>R30</b></div><div class="item" data-q="olmeca silver"><div class="iname"><span class="n">Olmeca Silver</span></div><b class='pr'>R30</b></div><div class="item" data-q="ponchos"><div class="iname"><span class="n">Ponchos</span></div><b class='pr'>R30</b></div><div class="item" data-q="stroh"><div class="iname"><span class="n">Stroh</span></div><b class='pr'>R36</b></div><div class="item" data-q="don julio"><div class="iname"><span class="n">Don Julio</span></div><b class='pr'>R70</b></div><div class="item" data-q="oyster shot"><div class="iname"><span class="n">Oyster Shot</span></div><b class='pr'>R30</b></div><div class="sdeals"><article class="deal" data-q="the knockout mike tyson"><div class="drow"><div class="dl"><h3>THE KNOCKOUT</h3><div class="line">Mike Tyson</div></div><em>R149</em></div></article><article class="deal" data-q="jägerbomb squad 4× jägerbombs"><div class="drow"><div class="dl"><h3>JÄGERBOMB SQUAD</h3><div class="line">4× Jägerbombs</div></div><em>R139</em></div></article><article class="deal" data-q="tequila time 5× el jimador"><div class="drow"><div class="dl"><h3>TEQUILA TIME</h3><div class="line">5× El Jimador</div></div><em>R99</em></div></article><article class="deal" data-q="fire starter 5× jack daniel&#x27;s fire"><div class="drow"><div class="dl"><h3>FIRE STARTER</h3><div class="line">5× Jack Daniel&#x27;s Fire</div></div><em>R99</em></div></article><article class="deal" data-q="tang attack 10× tang cherry / apple / blueberry"><div class="drow"><div class="dl"><h3>TANG ATTACK</h3><div class="line">10× Tang Cherry / Apple / Blueberry</div></div><em>R99</em></div></article><article class="deal" data-q="10 × shooter deal cactus jack bubblegum · po10c · springbok · strawberry lips"><div class="drow"><div class="dl"><h3>10 × SHOOTER DEAL</h3><div class="line">Cactus Jack Bubblegum · Po10c · Springbok · Strawberry Lips</div></div><em>R149</em></div></article></div></section><section id="house-rules" class="sec" data-title="House Rules"><header class="sec-head"><div class="kick">Ref&#x27;s Notes</div><div class="hh"><h2>House Rules</h2></div></header><ol class='rules'><li><b>1</b><span>Drinks on the table, luck on the machines, both in moderation.</span></li><li><b>2</b><span>Spin responsibly, sip responsibly. The machines don&#x27;t do rounds, we do.</span></li><li><b>3</b><span>No raincheck on doubles.</span></li><li><b>4</b><span>The barman&#x27;s call is final. No VAR.</span></li><li><b>5</b><span>Designated drivers get the man-of-the-match nod.</span></li></ol></section>
+<p id="none" class="none">No drinks match that search.</p>
+</main>
+<footer class="foot">
+  <p>Not for sale to persons under the age of 18. Please drink responsibly.</p>
+  <p>Gambling: 18+ only. Winners know when to stop. National Responsible Gambling Programme toll-free helpline 0800 006 008.</p>
+  <p class="venue">Sovereign Sports Café · Jeffreys Bay</p>
+</footer>
+<script>(function(){
+  const q = document.getElementById('q');
+  const chips = [...document.querySelectorAll('.chip')];
+  const secs = [...document.querySelectorAll('.sec')];
+  const none = document.getElementById('none');
+  const sticky = document.querySelector('.sticky');
+  let lock = false;
+
+  function setNavH(){
+    document.documentElement.style.setProperty('--nav-h', sticky.offsetHeight + 'px');
+  }
+  setNavH();
+  window.addEventListener('resize', setNavH);
+
+  q.addEventListener('input', function(){
+    const term = q.value.trim().toLowerCase();
+    document.body.classList.toggle('is-filter', !!term);
+    let hits = 0;
+    document.querySelectorAll('.item, .deal').forEach(el => {
+      const ok = !term || (el.getAttribute('data-q') || '').includes(term);
+      el.classList.toggle('is-hide', !ok);
+      if (ok) hits++;
+    });
+    secs.forEach(sec => {
+      const any = sec.querySelector('.item:not(.is-hide), .deal:not(.is-hide), .rules');
+      sec.classList.toggle('is-empty', !!(term && !any));
+    });
+    none.classList.toggle('is-show', !!term && hits === 0);
+  });
+
+  function setOn(id){
+    chips.forEach(c => c.classList.toggle('is-on', c.getAttribute('href') === '#' + id));
+  }
+
+  function spy(){
+    if (lock) return;
+    const line = sticky.getBoundingClientRect().bottom + 16;
+    let current = secs[0];
+    secs.forEach(s => {
+      if (s.getBoundingClientRect().top <= line) current = s;
+    });
+    const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 12;
+    if (atEnd) current = secs[secs.length - 1];
+    setOn(current.id);
+  }
+  window.addEventListener('scroll', spy, {passive:true});
+  spy();
+
+  chips.forEach(c => c.addEventListener('click', function(e){
+    const id = this.getAttribute('href').slice(1);
+    const t = document.getElementById(id);
+    if (!t) return;
+    e.preventDefault();
+    lock = true;
+    setOn(id);
+    const top = t.getBoundingClientRect().top + window.scrollY - (sticky.offsetHeight + 12);
+    window.scrollTo({top, behavior:'smooth'});
+    history.replaceState(null, '', '#' + id);
+    const done = () => { lock = false; spy(); };
+    window.addEventListener('scrollend', done, {once:true});
+    setTimeout(done, 1200);
+  }));
+})();
+</script>
+</body>
+</html>
